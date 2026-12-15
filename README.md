@@ -3,17 +3,13 @@
 Power BI projects I've built to practise analysing data and presenting insights. I'm a junior data analyst based in West London.
 
 - [Project 1: Retail Sales Performance Dashboard](#project-1-retail-sales-performance-dashboard-power-bi)
-- 
-- ![Retail Sales Performance Dashboard](retail_sales_dashboard.png)
-- 
 - [Project 2: Sales Performance Dashboard](#project-2-sales-performance-dashboard-power-bi)
-
-- ![Sales Performance Dashboard](sales_performance_dashboard.png)
 
 ---
 
 ## Project 1: Retail Sales Performance Dashboard (Power BI)
 
+![Retail Sales Performance Dashboard](retail_sales_dashboard.png)
 
 ### Overview
 
@@ -56,7 +52,7 @@ Power BI · Power Query · DAX · data validation · KPI reporting · data visua
 
 ## Project 2: Sales Performance Dashboard (Power BI)
 
-
+![Sales Performance Dashboard](sales_performance_dashboard.png)
 
 ### Overview
 
