@@ -9,7 +9,6 @@ Power BI projects I've built to practise analysing data and presenting insights.
 
 ## Project 1: Retail Sales Performance Dashboard (Power BI)
 
-![Retail Sales Performance Dashboard](images/retail_sales_dashboard.png)
 
 ### Overview
 
@@ -52,7 +51,7 @@ Power BI · Power Query · DAX · data validation · KPI reporting · data visua
 
 ## Project 2: Sales Performance Dashboard (Power BI)
 
-![Sales Performance Dashboard](images/sales_performance_dashboard.png)
+
 
 ### Overview
 
